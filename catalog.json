@@ -332,6 +332,789 @@
    "size": 104673484,
    "sha256": "369339b0a6842f14c9f3029686878b3eb2492cad1458f801eeb2d9a76ff31314",
    "date": "20261220"
+  },
+  {
+   "id": "am",
+   "name": "Armenia",
+   "group": "Asia",
+   "file": "am-20261220.pmtiles",
+   "size": 66891393,
+   "sha256": "8a818e23ca4946aa0cb91c391057c4ce2c0aa4664fbb68eaad5341511bf5282c",
+   "date": "20261220"
+  },
+  {
+   "id": "az",
+   "name": "Azerbaijan",
+   "group": "Asia",
+   "file": "az-20261220.pmtiles",
+   "size": 87120737,
+   "sha256": "524a877539e5c70988e5bca9d83e9dca189fdca59272cd32be62cb645fd4ce6a",
+   "date": "20261220"
+  },
+  {
+   "id": "bd",
+   "name": "Bangladesh",
+   "group": "Asia",
+   "file": "bd-20261220.pmtiles",
+   "size": 254927521,
+   "sha256": "d7232e3f1b2e68c671e78f52577bf565c4aaa765b52ed09fee7f65ab79d93a90",
+   "date": "20261220"
+  },
+  {
+   "id": "bt",
+   "name": "Bhutan",
+   "group": "Asia",
+   "file": "bt-20261220.pmtiles",
+   "size": 39551226,
+   "sha256": "71b41afd69d5906c0c94e0375150e2ba167af41d0df2e648f22f8e30037064d7",
+   "date": "20261220"
+  },
+  {
+   "id": "kh",
+   "name": "Cambodia",
+   "group": "Asia",
+   "file": "kh-20261220.pmtiles",
+   "size": 59554289,
+   "sha256": "71706a24c8c54c007faab00cf80aed3b55f3e52c77d7cfdedb89b80db300ed99",
+   "date": "20261220"
+  },
+  {
+   "id": "ge",
+   "name": "Georgia",
+   "group": "Asia",
+   "file": "ge-20261220.pmtiles",
+   "size": 141708066,
+   "sha256": "45b1fe7671f8245c515dfeacbc02bd50ae6b39df6ff01535be3bcead55f80469",
+   "date": "20261220"
+  },
+  {
+   "id": "id",
+   "name": "Indonesia",
+   "group": "Asia",
+   "file": "id-20261220.pmtiles",
+   "size": 1324504542,
+   "sha256": "f604f6ab169223d42d95328d6b343396548440d900e3a08cdccba6c7ac84e30a",
+   "date": "20261220"
+  },
+  {
+   "id": "jp",
+   "name": "Japan",
+   "group": "Asia",
+   "file": "jp-20261220.pmtiles",
+   "size": 1688500253,
+   "sha256": "ee17d5bdaeafb649116388c0c6a73dd397f7384fd137def4d798e6090e1183d6",
+   "date": "20261220"
+  },
+  {
+   "id": "kz",
+   "name": "Kazakhstan",
+   "group": "Asia",
+   "file": "kz-20261220.pmtiles",
+   "size": 427526908,
+   "sha256": "58cd75255c9c4d0fadd0ea537f13ef7c7f6ebc925e0f8497d4d93343b6a28d45",
+   "date": "20261220"
+  },
+  {
+   "id": "kg",
+   "name": "Kyrgyzstan",
+   "group": "Asia",
+   "file": "kg-20261220.pmtiles",
+   "size": 143052695,
+   "sha256": "a0bd9257269eabd5be3c7dfe66a520de67c5d8bc64b3126bc2df8559d9e2d888",
+   "date": "20261220"
+  },
+  {
+   "id": "la",
+   "name": "Laos",
+   "group": "Asia",
+   "file": "la-20261220.pmtiles",
+   "size": 91802990,
+   "sha256": "a6543d4a58548bbf36e73545fb3ef7732702a69d8e678f503d03b2cf1b3e275d",
+   "date": "20261220"
+  },
+  {
+   "id": "my",
+   "name": "Malaysia",
+   "group": "Asia",
+   "file": "my-20261220.pmtiles",
+   "size": 220221682,
+   "sha256": "e6904ef865dadccec1dca1679771260e120ee07c43a47df54ea7fa260adf13c0",
+   "date": "20261220"
+  },
+  {
+   "id": "mv",
+   "name": "Maldives",
+   "group": "Asia",
+   "file": "mv-20261220.pmtiles",
+   "size": 8496208,
+   "sha256": "fbc358b1e9944ea5f8240a4c7f2ba46bb476303cee5ea456acc2c40d896a3b3d",
+   "date": "20261220"
+  },
+  {
+   "id": "np",
+   "name": "Nepal",
+   "group": "Asia",
+   "file": "np-20261220.pmtiles",
+   "size": 332276571,
+   "sha256": "7522f751824c12b01589a940f30fc322baa8ba7c74f69e4aa401f203199d36f1",
+   "date": "20261220"
+  },
+  {
+   "id": "ph",
+   "name": "Philippines",
+   "group": "Asia",
+   "file": "ph-20261220.pmtiles",
+   "size": 494716095,
+   "sha256": "16b3f683e74b78a055817e8bfef212a709894cb8fa22d5e5874fb6a8f0fc80e8",
+   "date": "20261220"
+  },
+  {
+   "id": "sg",
+   "name": "Singapore",
+   "group": "Asia",
+   "file": "sg-20261220.pmtiles",
+   "size": 21570382,
+   "sha256": "da5f5b4d963582b3cedad201384cf66a129526d22a3e33d0e3d0b65eb68fb57b",
+   "date": "20261220"
+  },
+  {
+   "id": "kr",
+   "name": "South Korea",
+   "group": "Asia",
+   "file": "kr-20261220.pmtiles",
+   "size": 369973704,
+   "sha256": "d398c9d610dabbf8f18f28d8f1247ba7761b5c0de7752f328085c845ce4140b7",
+   "date": "20261220"
+  },
+  {
+   "id": "lk",
+   "name": "Sri Lanka",
+   "group": "Asia",
+   "file": "lk-20261220.pmtiles",
+   "size": 113726471,
+   "sha256": "2aa362b2b5741f3876936f1ac151aa777127ab8f73ba37eb3ce87bc04b32002d",
+   "date": "20261220"
+  },
+  {
+   "id": "tw",
+   "name": "Taiwan",
+   "group": "Asia",
+   "file": "tw-20261220.pmtiles",
+   "size": 200973299,
+   "sha256": "232b98029141042ca62c90e49ab4a15106aeeb8523242fa476fefd59b67c2b32",
+   "date": "20261220"
+  },
+  {
+   "id": "th",
+   "name": "Thailand",
+   "group": "Asia",
+   "file": "th-20261220.pmtiles",
+   "size": 405630600,
+   "sha256": "57b5f757ac26f42873c8bb3259ba750c65e3bfd213ea8bf736b98d71bef69886",
+   "date": "20261220"
+  },
+  {
+   "id": "uz",
+   "name": "Uzbekistan",
+   "group": "Asia",
+   "file": "uz-20261220.pmtiles",
+   "size": 180379991,
+   "sha256": "7c7b5b9d6656c50db74d81fe2d4c6f3bd4846c7c93f74959aa80dc616654f226",
+   "date": "20261220"
+  },
+  {
+   "id": "vn",
+   "name": "Vietnam",
+   "group": "Asia",
+   "file": "vn-20261220.pmtiles",
+   "size": 333960524,
+   "sha256": "a84ce288bacc0f6f80483481b41b870778276a7fce2e2be008280052c0e148f9",
+   "date": "20261220"
+  },
+  {
+   "id": "bh",
+   "name": "Bahrain",
+   "group": "Middle East",
+   "file": "bh-20261220.pmtiles",
+   "size": 9325385,
+   "sha256": "f3541d0e08051cd6876301ff1c55d1d10749043d0cb6e6492511dc5ce3f58a42",
+   "date": "20261220"
+  },
+  {
+   "id": "jo",
+   "name": "Jordan",
+   "group": "Middle East",
+   "file": "jo-20261220.pmtiles",
+   "size": 36598302,
+   "sha256": "e2f3c8c30b7a56db0c59f036081fe03ef0f7fa2c7ab8f07a98c131452bfd404f",
+   "date": "20261220"
+  },
+  {
+   "id": "kw",
+   "name": "Kuwait",
+   "group": "Middle East",
+   "file": "kw-20261220.pmtiles",
+   "size": 16517534,
+   "sha256": "50798cf340aab52ca335afad8371443f81386066125532ab10497c543cf5be92",
+   "date": "20261220"
+  },
+  {
+   "id": "om",
+   "name": "Oman",
+   "group": "Middle East",
+   "file": "om-20261220.pmtiles",
+   "size": 49668011,
+   "sha256": "a1941da65fc06503445bda65c9cbbb7f26c5fd72edc4b1bc0ccf4b560da1270a",
+   "date": "20261220"
+  },
+  {
+   "id": "qa",
+   "name": "Qatar",
+   "group": "Middle East",
+   "file": "qa-20261220.pmtiles",
+   "size": 20254741,
+   "sha256": "8f98d2cc1e3b22a8984053d838f170eee7f82cdd00d318c74873360e57752437",
+   "date": "20261220"
+  },
+  {
+   "id": "sa",
+   "name": "Saudi Arabia",
+   "group": "Middle East",
+   "file": "sa-20261220.pmtiles",
+   "size": 255075568,
+   "sha256": "8c7be44c6afa52085ec880982f9e0858b31c2e34be9a08eea4e41e6fc111374c",
+   "date": "20261220"
+  },
+  {
+   "id": "tr",
+   "name": "Turkey",
+   "group": "Middle East",
+   "file": "tr-20261220.pmtiles",
+   "size": 907230948,
+   "sha256": "556cb13b70bd24eecab8f5544836aee2aba1b5061b33435254700bd197fc430b",
+   "date": "20261220"
+  },
+  {
+   "id": "ae",
+   "name": "United Arab Emirates",
+   "group": "Middle East",
+   "file": "ae-20261220.pmtiles",
+   "size": 64595015,
+   "sha256": "9b921372b53fadf986cf70391a5cd0016d731a4e916e221dfbb19806e1d1f146",
+   "date": "20261220"
+  },
+  {
+   "id": "at",
+   "name": "Austria",
+   "group": "Europe",
+   "file": "at-20261220.pmtiles",
+   "size": 652579758,
+   "sha256": "b306159996e2a7647e8fac769819d941050f5607bd3f776c1785d54db075700f",
+   "date": "20261220"
+  },
+  {
+   "id": "be",
+   "name": "Belgium",
+   "group": "Europe",
+   "file": "be-20261220.pmtiles",
+   "size": 458245268,
+   "sha256": "69056179f5f7628e6cd0cfef4127a4547865d3dc2bfea609f78c320ef0d6b7e4",
+   "date": "20261220"
+  },
+  {
+   "id": "hr",
+   "name": "Croatia",
+   "group": "Europe",
+   "file": "hr-20261220.pmtiles",
+   "size": 262514134,
+   "sha256": "2f3748aa8c21b4361131404466e63ea99e6361c9a27e2eee596bdae7c311fb73",
+   "date": "20261220"
+  },
+  {
+   "id": "cz",
+   "name": "Czechia",
+   "group": "Europe",
+   "file": "cz-20261220.pmtiles",
+   "size": 704762663,
+   "sha256": "78ecac42ffd890276435e2ec5060393d4f0aa0aee63ba050979acdc1d85f8c34",
+   "date": "20261220"
+  },
+  {
+   "id": "dk",
+   "name": "Denmark",
+   "group": "Europe",
+   "file": "dk-20261220.pmtiles",
+   "size": 358102722,
+   "sha256": "76b852a256b61919b6cf0d1e2c51c6f59a4e2d41bf591ee1503832c14337acd1",
+   "date": "20261220"
+  },
+  {
+   "id": "fi",
+   "name": "Finland",
+   "group": "Europe",
+   "file": "fi-20261220.pmtiles",
+   "size": 1092945204,
+   "sha256": "73cd0a01504b15eb7002dd9774aa91bb1dfaa4554e25a9531b01e2faddfc6844",
+   "date": "20261220"
+  },
+  {
+   "id": "gr",
+   "name": "Greece",
+   "group": "Europe",
+   "file": "gr-20261220.pmtiles",
+   "size": 360747109,
+   "sha256": "bb26bbda4fa0a5864f3fdf1cd297ffa52deba8e63d80189f88f1fff20b340a46",
+   "date": "20261220"
+  },
+  {
+   "id": "hu",
+   "name": "Hungary",
+   "group": "Europe",
+   "file": "hu-20261220.pmtiles",
+   "size": 318640812,
+   "sha256": "b3b9c2d57d22f0b7a92ef72e627a2f3247c97b027252fb0b3b785d3a76623996",
+   "date": "20261220"
+  },
+  {
+   "id": "is",
+   "name": "Iceland",
+   "group": "Europe",
+   "file": "is-20261220.pmtiles",
+   "size": 173043419,
+   "sha256": "5ce51194f29d8f9fb14ab9b0f7788e78d09567fadb169705bd37069f4b936dc2",
+   "date": "20261220"
+  },
+  {
+   "id": "ie",
+   "name": "Ireland",
+   "group": "Europe",
+   "file": "ie-20261220.pmtiles",
+   "size": 276407752,
+   "sha256": "c303afc485ce09584c07c7397b0480b7fee27598370eb4445ed57f1d072f3069",
+   "date": "20261220"
+  },
+  {
+   "id": "it",
+   "name": "Italy",
+   "group": "Europe",
+   "file": "it-20261220.pmtiles",
+   "size": 1812827999,
+   "sha256": "1374ff4dc94f484b28cb10065d1a2b75e94ba83cf81d02943d75b07d0b1ae228",
+   "date": "20261220"
+  },
+  {
+   "id": "nl",
+   "name": "Netherlands",
+   "group": "Europe",
+   "file": "nl-20261220.pmtiles",
+   "size": 726258080,
+   "sha256": "c16522a600319984a312619ae83987e6e0f09f5caa0a69f2537fe644d731d10e",
+   "date": "20261220"
+  },
+  {
+   "id": "no",
+   "name": "Norway",
+   "group": "Europe",
+   "file": "no-20261220.pmtiles",
+   "size": 1772152411,
+   "sha256": "a4cf5f7fb8f0dd9d5dbd260b7044eead957c00f97f45d8d07d76c33e12128481",
+   "date": "20261220"
+  },
+  {
+   "id": "pl",
+   "name": "Poland",
+   "group": "Europe",
+   "file": "pl-20261220.pmtiles",
+   "size": 1832836903,
+   "sha256": "e79c1ffbecf4e6c20bf25f61ce4430e4de471053c7e95865c7edf82aebf652a4",
+   "date": "20261220"
+  },
+  {
+   "id": "pt",
+   "name": "Portugal",
+   "group": "Europe",
+   "file": "pt-20261220.pmtiles",
+   "size": 381791386,
+   "sha256": "6198f70ac62bd8bd1691b13ecb97befa86d2d833f7ef945484f564028fa29e5e",
+   "date": "20261220"
+  },
+  {
+   "id": "es",
+   "name": "Spain",
+   "group": "Europe",
+   "file": "es-20261220.pmtiles",
+   "size": 1439105319,
+   "sha256": "e525cd7c803b5f3a31ee07cb010023a31000d5175466b44d68cabe5a43824183",
+   "date": "20261220"
+  },
+  {
+   "id": "se",
+   "name": "Sweden",
+   "group": "Europe",
+   "file": "se-20261220.pmtiles",
+   "size": 1738672323,
+   "sha256": "ca34fb5d34865ab5eae539c37d4fcce8221bf09f0fcea8a1f012c7dae9261273",
+   "date": "20261220"
+  },
+  {
+   "id": "ch",
+   "name": "Switzerland",
+   "group": "Europe",
+   "file": "ch-20261220.pmtiles",
+   "size": 394869294,
+   "sha256": "aa034b5ba305d759e6e11a93dbdd79ae1fcb5f7e4c94747be7d02ea8cc2c69a4",
+   "date": "20261220"
+  },
+  {
+   "id": "gb",
+   "name": "United Kingdom",
+   "group": "Europe",
+   "file": "gb-20261220.pmtiles",
+   "size": 1733075179,
+   "sha256": "bd69b3fc0284f78ab611ce2c509e4d4b278a21580870ac985114d75172a4ea58",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-auvergne-rhone-alpes",
+   "name": "Auvergne-Rhône-Alpes",
+   "group": "France",
+   "file": "fr-auvergne-rhone-alpes-20261220.pmtiles",
+   "size": 553720788,
+   "sha256": "2b7314eb90008137235b390f1751cfd33ed2796fd72e4ca0457c5d7fa48ad85c",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-bourgogne-franche-comte",
+   "name": "Bourgogne-Franche-Comté",
+   "group": "France",
+   "file": "fr-bourgogne-franche-comte-20261220.pmtiles",
+   "size": 296465087,
+   "sha256": "992c7b2f51624ea202c71fd85d4e14041b3881372e2fc008fbf2a58e805c1259",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-bretagne",
+   "name": "Brittany",
+   "group": "France",
+   "file": "fr-bretagne-20261220.pmtiles",
+   "size": 262807223,
+   "sha256": "6b8cc15d65aef67e137636b1bad4329c101faf6bc91709ae58caddcdea068c44",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-centre-val-de-loire",
+   "name": "Centre-Val de Loire",
+   "group": "France",
+   "file": "fr-centre-val-de-loire-20261220.pmtiles",
+   "size": 214261282,
+   "sha256": "c2538bca0455c4059fd22beb12575ffce5629f78039a4fc04cd576db79418730",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-corse",
+   "name": "Corsica",
+   "group": "France",
+   "file": "fr-corse-20261220.pmtiles",
+   "size": 34439223,
+   "sha256": "6145cc2384d5196132e0bafd99d7e99690c07abb4fbb2e769ca54a50b10ff49e",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-grand-est",
+   "name": "Grand Est",
+   "group": "France",
+   "file": "fr-grand-est-20261220.pmtiles",
+   "size": 304509920,
+   "sha256": "d6f5cbc7a50359057e625b4d2789a831600586ac09179f42d8cb70553d3f33f1",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-hauts-de-france",
+   "name": "Hauts-de-France",
+   "group": "France",
+   "file": "fr-hauts-de-france-20261220.pmtiles",
+   "size": 244101924,
+   "sha256": "b9887913c3893bc8a9b9ad521e37b4445d80690b65ccc0c38d06bc6b1882db6d",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-normandie",
+   "name": "Normandy",
+   "group": "France",
+   "file": "fr-normandie-20261220.pmtiles",
+   "size": 213026066,
+   "sha256": "2e2570265332263f2c7cf2b39b738afeef77714f8bd22ece8269194e098992b8",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-nouvelle-aquitaine",
+   "name": "Nouvelle-Aquitaine",
+   "group": "France",
+   "file": "fr-nouvelle-aquitaine-20261220.pmtiles",
+   "size": 500312707,
+   "sha256": "4f50d0c2ba650e411d26f35ee975ee448c2a359451981e061a7db581d62c33e8",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-occitanie",
+   "name": "Occitanie",
+   "group": "France",
+   "file": "fr-occitanie-20261220.pmtiles",
+   "size": 483530458,
+   "sha256": "1ac9fcb9325f5018e94541e9c6aa03d8b20f9c02031c374ab6d138f2fe764dd7",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-ile-de-france",
+   "name": "Paris region (Île-de-France)",
+   "group": "France",
+   "file": "fr-ile-de-france-20261220.pmtiles",
+   "size": 173106009,
+   "sha256": "90665f46aeef62b3d53050b07b8aafb0a4d75bba25e9de38b26ae39966e9d425",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-pays-de-la-loire",
+   "name": "Pays de la Loire",
+   "group": "France",
+   "file": "fr-pays-de-la-loire-20261220.pmtiles",
+   "size": 272207700,
+   "sha256": "ceeb5c6f8d203c3f479777bc862d019f4fbaee527027930a93289e8e27ffd5db",
+   "date": "20261220"
+  },
+  {
+   "id": "fr-provence-alpes-cote-d-azur",
+   "name": "Provence-Alpes-Côte d'Azur",
+   "group": "France",
+   "file": "fr-provence-alpes-cote-d-azur-20261220.pmtiles",
+   "size": 238011399,
+   "sha256": "f46252792168ed1ec9b725a4fbbdd0428532f8a2b00d0d64804c7896e014be0c",
+   "date": "20261220"
+  },
+  {
+   "id": "de-baden-wurttemberg",
+   "name": "Baden-Württemberg",
+   "group": "Germany",
+   "file": "de-baden-wurttemberg-20261220.pmtiles",
+   "size": 430356505,
+   "sha256": "ae36986ca1f58153458dff25fae25b872ae36e8b324e3351f7c510467368c919",
+   "date": "20261220"
+  },
+  {
+   "id": "de-bayern",
+   "name": "Bavaria",
+   "group": "Germany",
+   "file": "de-bayern-20261220.pmtiles",
+   "size": 633771188,
+   "sha256": "7b1c888accb04f2c9d167f18fec8daa7d0b82b0cef4855dd923c2159a52bf613",
+   "date": "20261220"
+  },
+  {
+   "id": "de-berlin",
+   "name": "Berlin",
+   "group": "Germany",
+   "file": "de-berlin-20261220.pmtiles",
+   "size": 49280918,
+   "sha256": "c352da5e5f29c8949eb4251831d939ae16fa427ee5e6fbabe4338e8c66939321",
+   "date": "20261220"
+  },
+  {
+   "id": "de-brandenburg",
+   "name": "Brandenburg",
+   "group": "Germany",
+   "file": "de-brandenburg-20261220.pmtiles",
+   "size": 185309101,
+   "sha256": "f80f4c5db44381b8e525563522c0691f5002cfe00be9d2ffcbb9bab8f8a87117",
+   "date": "20261220"
+  },
+  {
+   "id": "de-bremen",
+   "name": "Bremen",
+   "group": "Germany",
+   "file": "de-bremen-20261220.pmtiles",
+   "size": 17755424,
+   "sha256": "1caf9d40b737aa7e2110002f64cafadc33d2b16be0714cb9b6a59a019ad27a43",
+   "date": "20261220"
+  },
+  {
+   "id": "de-hamburg",
+   "name": "Hamburg",
+   "group": "Germany",
+   "file": "de-hamburg-20261220.pmtiles",
+   "size": 31542173,
+   "sha256": "c31ea32c6145f5b07dfcaafd874aa694442846fab3093c7a382e879156b56f9b",
+   "date": "20261220"
+  },
+  {
+   "id": "de-hessen",
+   "name": "Hesse",
+   "group": "Germany",
+   "file": "de-hessen-20261220.pmtiles",
+   "size": 233896142,
+   "sha256": "af2f7baa21c34445602103569766d6860758b9b11b1b48fdf172024dc2cbb0ef",
+   "date": "20261220"
+  },
+  {
+   "id": "de-niedersachsen",
+   "name": "Lower Saxony",
+   "group": "Germany",
+   "file": "de-niedersachsen-20261220.pmtiles",
+   "size": 403707954,
+   "sha256": "f9a217172ddbb0c42b32c43ad6a1181f7282e8efaaa8535438ff1d3239aec15a",
+   "date": "20261220"
+  },
+  {
+   "id": "de-mecklenburg-vorpommern",
+   "name": "Mecklenburg-Western Pomerania",
+   "group": "Germany",
+   "file": "de-mecklenburg-vorpommern-20261220.pmtiles",
+   "size": 139250638,
+   "sha256": "46ca3f152575dc81270374764f1706c518cf8c4b67c5a474d689ed9804103bf7",
+   "date": "20261220"
+  },
+  {
+   "id": "de-nordrhein-westfalen",
+   "name": "North Rhine-Westphalia",
+   "group": "Germany",
+   "file": "de-nordrhein-westfalen-20261220.pmtiles",
+   "size": 546125228,
+   "sha256": "7c6e16ab41cff82818a3a62bccdc447ef275b58fd9a4f642fe12c9f1e56383c1",
+   "date": "20261220"
+  },
+  {
+   "id": "de-rheinland-pfalz",
+   "name": "Rhineland-Palatinate",
+   "group": "Germany",
+   "file": "de-rheinland-pfalz-20261220.pmtiles",
+   "size": 220914918,
+   "sha256": "08192ddece5f60b961cd36fc69c5bb16f6464dd56255c3ae9f85018cb7697056",
+   "date": "20261220"
+  },
+  {
+   "id": "de-saarland",
+   "name": "Saarland",
+   "group": "Germany",
+   "file": "de-saarland-20261220.pmtiles",
+   "size": 41905751,
+   "sha256": "8d299c73fe966fe9b8cd8adfa27609a58ecb3381d9e178a3da081ca53c312d6c",
+   "date": "20261220"
+  },
+  {
+   "id": "de-sachsen",
+   "name": "Saxony",
+   "group": "Germany",
+   "file": "de-sachsen-20261220.pmtiles",
+   "size": 202949058,
+   "sha256": "21a86657e6c39593ee6ddcdf9b9714c46d8df8d4bb36970cd39ca9c73ab0263b",
+   "date": "20261220"
+  },
+  {
+   "id": "de-sachsen-anhalt",
+   "name": "Saxony-Anhalt",
+   "group": "Germany",
+   "file": "de-sachsen-anhalt-20261220.pmtiles",
+   "size": 143752294,
+   "sha256": "0981162a1c841b285365e12165363cd77565dac990bddac246a8c011e7804bed",
+   "date": "20261220"
+  },
+  {
+   "id": "de-schleswig-holstein",
+   "name": "Schleswig-Holstein",
+   "group": "Germany",
+   "file": "de-schleswig-holstein-20261220.pmtiles",
+   "size": 144748983,
+   "sha256": "8e610d2cd92877d7c7cbe614a3e45aee29b049b5f25871a5866b3269bc02a18b",
+   "date": "20261220"
+  },
+  {
+   "id": "de-thuringen",
+   "name": "Thuringia",
+   "group": "Germany",
+   "file": "de-thuringen-20261220.pmtiles",
+   "size": 139861476,
+   "sha256": "f3c7a70c53972461cb8b100773e5b6aa8d37fa91312056c47682e15acc06e4ca",
+   "date": "20261220"
+  },
+  {
+   "id": "eg",
+   "name": "Egypt",
+   "group": "Africa",
+   "file": "eg-20261220.pmtiles",
+   "size": 168847407,
+   "sha256": "c6d289bdb8ccc5fd562b4fc2923e63ea9f23defa9a3fda8fa453a2445f442c64",
+   "date": "20261220"
+  },
+  {
+   "id": "ke",
+   "name": "Kenya",
+   "group": "Africa",
+   "file": "ke-20261220.pmtiles",
+   "size": 236278124,
+   "sha256": "cf132e9dbf883f8a08e2ffbff063350fb3cdbc67211ae3da3391040fb8cd2d19",
+   "date": "20261220"
+  },
+  {
+   "id": "mu",
+   "name": "Mauritius",
+   "group": "Africa",
+   "file": "mu-20261220.pmtiles",
+   "size": 11382015,
+   "sha256": "d68b92fa4a52948c7eab491f4527dd1817812dab673b45b9b5b3c60d700d31b6",
+   "date": "20261220"
+  },
+  {
+   "id": "ma",
+   "name": "Morocco",
+   "group": "Africa",
+   "file": "ma-20261220.pmtiles",
+   "size": 242806955,
+   "sha256": "2ac71f78e04d2f5c4a468f628f29a765c922c19a71918ce2d0395611c5dc31ff",
+   "date": "20261220"
+  },
+  {
+   "id": "sc",
+   "name": "Seychelles",
+   "group": "Africa",
+   "file": "sc-20261220.pmtiles",
+   "size": 4885768,
+   "sha256": "78ba9d6f1ecf7c186ba265ec83f0b2da6b794a704685d1b904313692de0de4d5",
+   "date": "20261220"
+  },
+  {
+   "id": "za",
+   "name": "South Africa",
+   "group": "Africa",
+   "file": "za-20261220.pmtiles",
+   "size": 453892394,
+   "sha256": "7f010911e561c4c3da061cf93b431d52489d890421740b59b7bbac92840a7a04",
+   "date": "20261220"
+  },
+  {
+   "id": "tz",
+   "name": "Tanzania",
+   "group": "Africa",
+   "file": "tz-20261220.pmtiles",
+   "size": 389692968,
+   "sha256": "b542d4dc7e95f96068480efa5a5c3362ba46271c2e2ad33ec6790c5ce5b67089",
+   "date": "20261220"
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "group": "Oceania",
+   "file": "au-20261220.pmtiles",
+   "size": 1337991337,
+   "sha256": "dc983adec100d2baccd8f58cc2a64719a16d63115a36e1308593e55ac13a6ce5",
+   "date": "20261220"
+  },
+  {
+   "id": "nz",
+   "name": "New Zealand",
+   "group": "Oceania",
+   "file": "nz-20261220.pmtiles",
+   "size": 427603987,
+   "sha256": "a1f2df086caba1704fff90627264a621dc5da1f960f57056f3455b3c272e1e67",
+   "date": "20261220"
   }
  ]
 }
