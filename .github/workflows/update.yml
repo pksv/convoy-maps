@@ -1,0 +1,38 @@
+name: Update maps
+on:
+  schedule:
+    - cron: '17 3 * * *'   # every day at 08:47 in India; does nothing unless OpenFreeMap has a newer map
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Make every map again
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09   # v5
+      - name: Get the pmtiles tool
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/p.tgz" https://github.com/protomaps/go-pmtiles/releases/download/v1.31.2/go-pmtiles_1.31.2_Linux_x86_64.tar.gz
+          echo "3ed7dbf4ec2e6dfe5e25b6f70d1ffc932729f93c86db353bf514dd71010a312f  $RUNNER_TEMP/p.tgz" | sha256sum -c
+          mkdir "$RUNNER_TEMP/bin" && tar xzf "$RUNNER_TEMP/p.tgz" -C "$RUNNER_TEMP/bin"
+      - name: Make and publish the maps
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PMTILES: ${{ runner.temp }}/bin/pmtiles
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python3 update.py $FORCE
+      - name: Keep the list and borders in the repository
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalog.json borders
+          git diff --cached --quiet || { git commit -qm "Maps of $(date -u +%F)" && git pull -q --rebase && git push -q; }
+      - name: Report maps that failed
+        run: '[ ! -f failed.txt ] || { echo "Failed: $(cat failed.txt)"; exit 1; }'
