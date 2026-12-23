@@ -1,0 +1,22 @@
+{
+ "kit": {
+  "id": "kit",
+  "name": "Styles",
+  "group": "",
+  "file": "kit-20261223.zip",
+  "size": 5587378,
+  "sha256": "8d814e33a7c244283b556cdf808f3a743ad9e184e92549cce0991ec7440087a6",
+  "date": "20261223"
+ },
+ "maps": [
+  {
+   "id": "in-karnataka",
+   "name": "Karnataka",
+   "group": "India",
+   "file": "in-karnataka-20261220.pmtiles",
+   "size": 169100784,
+   "sha256": "58b3717dd88c6aed3eac42134943d4abb1a9fb7474548a2c74751a86f4cad3a9",
+   "date": "20261220"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+*.pmtiles
+*.zip
+.DS_Store
+._*
