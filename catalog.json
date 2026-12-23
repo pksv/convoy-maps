@@ -3,12 +3,147 @@
   "id": "kit",
   "name": "Styles",
   "group": "",
-  "file": "kit-20261223.zip",
-  "size": 5587378,
-  "sha256": "8d814e33a7c244283b556cdf808f3a743ad9e184e92549cce0991ec7440087a6",
-  "date": "20261223"
+  "file": "kit-20261220.zip",
+  "size": 5587368,
+  "sha256": "fcfcf72e5cdb713329638e70ffed68d946a8c5fa1c3275fce778ca01004e3159",
+  "date": "20261220"
  },
  "maps": [
+  {
+   "id": "in-andaman-and-nicobar-islands",
+   "name": "Andaman and Nicobar Islands",
+   "group": "India",
+   "file": "in-andaman-and-nicobar-islands-20261220.pmtiles",
+   "size": 6536617,
+   "sha256": "a76242a62fb09970f135656a1abd69ca5f5a83afc8bccfa5ca69517174a78875",
+   "date": "20261220"
+  },
+  {
+   "id": "in-andhra-pradesh",
+   "name": "Andhra Pradesh",
+   "group": "India",
+   "file": "in-andhra-pradesh-20261220.pmtiles",
+   "size": 167583253,
+   "sha256": "d6658edb7afb6b549a8928ac23879929cd2bafc7322b5a46e527a0ff5216d461",
+   "date": "20261220"
+  },
+  {
+   "id": "in-arunachal-pradesh",
+   "name": "Arunachal Pradesh",
+   "group": "India",
+   "file": "in-arunachal-pradesh-20261220.pmtiles",
+   "size": 25956614,
+   "sha256": "a8951042df98b40d2dfb90a47d35aea01034dda867ae73089605ff8f3535b92a",
+   "date": "20261220"
+  },
+  {
+   "id": "in-assam",
+   "name": "Assam",
+   "group": "India",
+   "file": "in-assam-20261220.pmtiles",
+   "size": 60062994,
+   "sha256": "94f7bcb958f17de5db2caa3e8bb32f7f3c925977fa82dadc2481e087b4b14044",
+   "date": "20261220"
+  },
+  {
+   "id": "in-bihar",
+   "name": "Bihar",
+   "group": "India",
+   "file": "in-bihar-20261220.pmtiles",
+   "size": 81083597,
+   "sha256": "3231f1312357ea2ec9ca4243205e5b50cacca4e624eb3773d36566305c76b000",
+   "date": "20261220"
+  },
+  {
+   "id": "in-chandigarh",
+   "name": "Chandigarh",
+   "group": "India",
+   "file": "in-chandigarh-20261220.pmtiles",
+   "size": 4488623,
+   "sha256": "eda1b8a2f514f9e5c45097f9540cabdfd8febcf1d957f0797b5e2217b6424de3",
+   "date": "20261220"
+  },
+  {
+   "id": "in-chhattisgarh",
+   "name": "Chhattisgarh",
+   "group": "India",
+   "file": "in-chhattisgarh-20261220.pmtiles",
+   "size": 55264197,
+   "sha256": "d03345fb9451d1e21cef7efaae7152adee936620c31509a6b2397dd9e270cf1e",
+   "date": "20261220"
+  },
+  {
+   "id": "in-dadra-and-nagar-haveli-and-daman-and-diu",
+   "name": "Dadra and Nagar Haveli and Daman and Diu",
+   "group": "India",
+   "file": "in-dadra-and-nagar-haveli-and-daman-and-diu-20261220.pmtiles",
+   "size": 3724313,
+   "sha256": "88fd4e55876b1cf558db9061fd45a1074bc7f3cff2a4b1e1230f2dbabfc53c8c",
+   "date": "20261220"
+  },
+  {
+   "id": "in-delhi",
+   "name": "Delhi",
+   "group": "India",
+   "file": "in-delhi-20261220.pmtiles",
+   "size": 19618942,
+   "sha256": "c8da2f646ab2dcdb0a888f45d653f05d54aa30bebc1a1893c65dafe888e8c126",
+   "date": "20261220"
+  },
+  {
+   "id": "in-goa",
+   "name": "Goa",
+   "group": "India",
+   "file": "in-goa-20261220.pmtiles",
+   "size": 12561030,
+   "sha256": "d22276874b7e8f2dd8ead2f116e0e0f971afd3f6d9ec84f58597e54f547c98e1",
+   "date": "20261220"
+  },
+  {
+   "id": "in-gujarat",
+   "name": "Gujarat",
+   "group": "India",
+   "file": "in-gujarat-20261220.pmtiles",
+   "size": 93614796,
+   "sha256": "203d9deb17a01089b830b340bb419a13bd0f2630486ed052d958bb053b55e58d",
+   "date": "20261220"
+  },
+  {
+   "id": "in-haryana",
+   "name": "Haryana",
+   "group": "India",
+   "file": "in-haryana-20261220.pmtiles",
+   "size": 49502420,
+   "sha256": "176db52a6948da82b47a3deaee1b10b7e14b66e9262456e1797ca1bb73eba28c",
+   "date": "20261220"
+  },
+  {
+   "id": "in-himachal-pradesh",
+   "name": "Himachal Pradesh",
+   "group": "India",
+   "file": "in-himachal-pradesh-20261220.pmtiles",
+   "size": 52720324,
+   "sha256": "b20d7357f2c1a1dc1a88d424fff3a6830e24fa8398cdf820c5e2e9ffa690e42a",
+   "date": "20261220"
+  },
+  {
+   "id": "in-jammu-and-kashmir",
+   "name": "Jammu and Kashmir",
+   "group": "India",
+   "file": "in-jammu-and-kashmir-20261220.pmtiles",
+   "size": 35689395,
+   "sha256": "7b2901b7da29f76d7b0782f87a9aee449c08876bff1c78af8bc9aa25bfc85214",
+   "date": "20261220"
+  },
+  {
+   "id": "in-jharkhand",
+   "name": "Jharkhand",
+   "group": "India",
+   "file": "in-jharkhand-20261220.pmtiles",
+   "size": 50011950,
+   "sha256": "0bb0a0c77cb810f9b9c1fb8a687d08d8cf5970a32160b1071807967af1d2390c",
+   "date": "20261220"
+  },
   {
    "id": "in-karnataka",
    "name": "Karnataka",
@@ -16,6 +151,186 @@
    "file": "in-karnataka-20261220.pmtiles",
    "size": 169100784,
    "sha256": "58b3717dd88c6aed3eac42134943d4abb1a9fb7474548a2c74751a86f4cad3a9",
+   "date": "20261220"
+  },
+  {
+   "id": "in-kerala",
+   "name": "Kerala",
+   "group": "India",
+   "file": "in-kerala-20261220.pmtiles",
+   "size": 132127952,
+   "sha256": "20b849b833ea42bed9dca39d0bf92489d784e5b1d5ae2178e173c65b43204924",
+   "date": "20261220"
+  },
+  {
+   "id": "in-ladakh",
+   "name": "Ladakh",
+   "group": "India",
+   "file": "in-ladakh-20261220.pmtiles",
+   "size": 20650161,
+   "sha256": "dff45277adc8798456c9d1cfa88277237b0128033f05ef20e88a29487c8d6c1a",
+   "date": "20261220"
+  },
+  {
+   "id": "in-lakshadweep",
+   "name": "Lakshadweep",
+   "group": "India",
+   "file": "in-lakshadweep-20261220.pmtiles",
+   "size": 3406189,
+   "sha256": "a584d9c288d830d5a5c52a3be061a6fe7414b8e21614e10ce08d322589362f62",
+   "date": "20261220"
+  },
+  {
+   "id": "in-madhya-pradesh",
+   "name": "Madhya Pradesh",
+   "group": "India",
+   "file": "in-madhya-pradesh-20261220.pmtiles",
+   "size": 202735659,
+   "sha256": "3422065b4bf15e9ac370214c8dbb346989bd63e10dd370dc205d20b172c59e18",
+   "date": "20261220"
+  },
+  {
+   "id": "in-maharashtra",
+   "name": "Maharashtra",
+   "group": "India",
+   "file": "in-maharashtra-20261220.pmtiles",
+   "size": 214841912,
+   "sha256": "66d15f921c77620b5e7d0eb7b31ba6c419ee0da5d27fe186dcc3d86590e85d41",
+   "date": "20261220"
+  },
+  {
+   "id": "in-manipur",
+   "name": "Manipur",
+   "group": "India",
+   "file": "in-manipur-20261220.pmtiles",
+   "size": 14567553,
+   "sha256": "7fa92d22c2df4f3fd3dac981373e237c3f31831071f84f809430dc1437e0bb52",
+   "date": "20261220"
+  },
+  {
+   "id": "in-meghalaya",
+   "name": "Meghalaya",
+   "group": "India",
+   "file": "in-meghalaya-20261220.pmtiles",
+   "size": 18509047,
+   "sha256": "57ef51a3235b07158f607a6e3b00b254a448df34768a2ca9d31feee6fb4ce8db",
+   "date": "20261220"
+  },
+  {
+   "id": "in-mizoram",
+   "name": "Mizoram",
+   "group": "India",
+   "file": "in-mizoram-20261220.pmtiles",
+   "size": 15059883,
+   "sha256": "3f504ee1447b4adf51dc8d455cde312d6d9e19f5ce840ff61ab31153b026f306",
+   "date": "20261220"
+  },
+  {
+   "id": "in-nagaland",
+   "name": "Nagaland",
+   "group": "India",
+   "file": "in-nagaland-20261220.pmtiles",
+   "size": 11211597,
+   "sha256": "88b41d9fc17f3966cdfa9a3fe5fb68249b515ed1999a29afaa231a35a28dbf94",
+   "date": "20261220"
+  },
+  {
+   "id": "in-odisha",
+   "name": "Odisha",
+   "group": "India",
+   "file": "in-odisha-20261220.pmtiles",
+   "size": 74387902,
+   "sha256": "97c2323912d31be84518a75a638f82c760699ff931c4e8a9e15527ae602b6597",
+   "date": "20261220"
+  },
+  {
+   "id": "in-puducherry",
+   "name": "Puducherry",
+   "group": "India",
+   "file": "in-puducherry-20261220.pmtiles",
+   "size": 7064347,
+   "sha256": "499ff073596bb0570eb25bb7b27ee734b0cede6296bd9e78b7ffa3afa1a991a9",
+   "date": "20261220"
+  },
+  {
+   "id": "in-punjab",
+   "name": "Punjab",
+   "group": "India",
+   "file": "in-punjab-20261220.pmtiles",
+   "size": 56898525,
+   "sha256": "8cf0709516b22b1a21b2d3eb50c7259b4cae24632a41fc8ddd286da844d06587",
+   "date": "20261220"
+  },
+  {
+   "id": "in-rajasthan",
+   "name": "Rajasthan",
+   "group": "India",
+   "file": "in-rajasthan-20261220.pmtiles",
+   "size": 177118191,
+   "sha256": "22401cccade800209fb4380faa66318a8e84c179fc67e747293b13d978c27bad",
+   "date": "20261220"
+  },
+  {
+   "id": "in-sikkim",
+   "name": "Sikkim",
+   "group": "India",
+   "file": "in-sikkim-20261220.pmtiles",
+   "size": 9052533,
+   "sha256": "e33ed14a55109c92b647af2d1c68ecf935bc9155aba84d12e0a5f05fa0e02323",
+   "date": "20261220"
+  },
+  {
+   "id": "in-tamil-nadu",
+   "name": "Tamil Nadu",
+   "group": "India",
+   "file": "in-tamil-nadu-20261220.pmtiles",
+   "size": 151801345,
+   "sha256": "5d66389fdfccc0cdfacd192d5b0a71d29eb1f4e5ae95be14cda96cf02776f365",
+   "date": "20261220"
+  },
+  {
+   "id": "in-telangana",
+   "name": "Telangana",
+   "group": "India",
+   "file": "in-telangana-20261220.pmtiles",
+   "size": 95846395,
+   "sha256": "a9454645d1341caa6ac674a2518f4d349c71893e958aa75b96298f4de77d4efa",
+   "date": "20261220"
+  },
+  {
+   "id": "in-tripura",
+   "name": "Tripura",
+   "group": "India",
+   "file": "in-tripura-20261220.pmtiles",
+   "size": 9446019,
+   "sha256": "55b1ab9af524adf88c140d8c58144861a62ec730f9bbd9d15f7dad6d6dcbc32a",
+   "date": "20261220"
+  },
+  {
+   "id": "in-uttar-pradesh",
+   "name": "Uttar Pradesh",
+   "group": "India",
+   "file": "in-uttar-pradesh-20261220.pmtiles",
+   "size": 183016204,
+   "sha256": "12e1bf4fc8d56270b97101a90510862d6378513bfca78c4d5b9bb91a08181bf7",
+   "date": "20261220"
+  },
+  {
+   "id": "in-uttarakhand",
+   "name": "Uttarakhand",
+   "group": "India",
+   "file": "in-uttarakhand-20261220.pmtiles",
+   "size": 59797356,
+   "sha256": "c974e68b113a4aeed6bd0ddf739c6f85d8a5dff12a3ca33d84aee1ad34604339",
+   "date": "20261220"
+  },
+  {
+   "id": "in-west-bengal",
+   "name": "West Bengal",
+   "group": "India",
+   "file": "in-west-bengal-20261220.pmtiles",
+   "size": 104673484,
+   "sha256": "369339b0a6842f14c9f3029686878b3eb2492cad1458f801eeb2d9a76ff31314",
    "date": "20261220"
   }
  ]
