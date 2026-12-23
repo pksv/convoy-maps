@@ -2,9 +2,9 @@
 Publishes new map files when OpenFreeMap has a newer planet file. Runs every day on GitHub (.github/workflows/update.yml);
 on a computer: python3 update.py  (needs `gh` signed in and the `pmtiles` tool; --force redoes everything, --only in-goa,in-kerala some)
 
-maps.json lists the maps: id, name, group, and for a new one "search", what to ask Nominatim for its border (e.g. "country=Thailand").
+maps.json lists the maps: id, name, group, "every" (make it again only after so many days), and for a new one "search", what to ask Nominatim for its border (e.g. "country=Thailand").
 """
-import argparse, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request
+import argparse, datetime, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request
 import kit
 REPO = os.environ.get('GITHUB_REPOSITORY', 'pksv/convoy-maps'); TAG = 'maps'
 BASE = 'https://btrfs.openfreemap.com/'
@@ -31,6 +31,10 @@ def newest():
     if not v: raise SystemExit('No planet files listed')
     return max(v)
 
+def age(a, b):
+    """Days between two dates like 20261220."""
+    d = lambda s: datetime.date(int(s[:4]), int(s[4:6]), int(s[6:])); return (d(b) - d(a)).days
+
 def border(m):
     f = f'borders/{m["id"]}.geojson'
     if not os.path.exists(f):
@@ -48,7 +52,7 @@ def main():
     old = json.load(open('catalog.json')) if os.path.exists('catalog.json') else {'maps': []}
     was = {m['id']: m for m in old['maps']}
     maps = json.load(open('maps.json')); only = a.only.split(',') if a.only else None
-    todo = [m for m in maps if (not only or m['id'] in only) and (a.force or m['id'] not in was or was[m['id']]['date'] < day)]
+    todo = [m for m in maps if (not only or m['id'] in only) and (a.force or m['id'] not in was or age(was[m['id']]['date'], day) >= m.get('every', 1))]
     print(f'Newest planet file {planet}; {len(todo)} of {len(maps)} maps to make', flush=True)
     if not todo: return
     now = dict(was); failed = []
